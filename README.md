@@ -170,8 +170,3 @@ The model uses **VGG16** (pretrained, top excluded) as a shared backbone with tw
 - `tensorflow-gpu` is not needed for TF 2.x — GPU support is built in
 - The model is saved as `facetracker.h5` and can be reloaded with `tf.keras.models.load_model()`
 
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
